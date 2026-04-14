@@ -1,0 +1,15 @@
+Library/
+Temp/
+obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+.vsconfig
+*.sln
+Assembly-CSharp*
